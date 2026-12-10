@@ -18,4 +18,4 @@ for nim in nim_mahasiswa:
         nim_terlihat.add(nim)
 
 print("Daftar NIM Mahasiswa:", nim_mahasiswa)
-print("NIM yang duplikat:", nim_duplikat)
+print("NIM yang duplikat:", sorted(nim_duplikat))
